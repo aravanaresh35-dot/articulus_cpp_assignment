@@ -39,6 +39,11 @@ Problem 2: click to toggle a point. G = best-fit circle, E = best-fit ellipse
 * The canvas is a fixed 640x640 logical square, letterboxed on resize.
 * GLUT callbacks have no user-data argument, so GlutHost.cpp holds one private
   (file-local) state struct.
+  ## Build on Windows (MSYS2 UCRT64)
+    pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-freeglut
+    .\build.bat 1    (Problem 1)
+    .\build.bat 2    (Problem 2)
+Tested on Windows and Linux.
 
 ## Testing
 tests/tests.cpp checks 100,000 random circles (each selected point within half
